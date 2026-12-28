@@ -1,6 +1,6 @@
 id = "must"
 name = "Must"
-version = "0.2.0"
+version = "0.3.0"
 schema_version = 1
 authors = ["Dominik Muc"]
 description = "Must support."
@@ -8,4 +8,4 @@ repository = "https://github.com/must-sh/must-zed"
 
 [grammars.must]
 repository = "https://github.com/must-sh/tree-sitter-must"
-rev = "75932528b6835b0f44537e90e6f4c1a25339f7b6"
+rev = "5e2466a25ffbaebde93581ea3626efd62f6de48c"
