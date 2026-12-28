@@ -6,6 +6,10 @@ authors = ["Dominik Muc"]
 description = "Must support."
 repository = "https://github.com/must-sh/must-zed"
 
+[language_servers.must]
+name = "Must LSP"
+languages = ["Must"]
+
 [grammars.must]
 repository = "https://github.com/must-sh/tree-sitter-must"
 rev = "5e2466a25ffbaebde93581ea3626efd62f6de48c"
