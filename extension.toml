@@ -1,6 +1,6 @@
 id = "must"
 name = "Must"
-version = "0.3.1"
+version = "0.3.2"
 schema_version = 1
 authors = ["Dominik Muc"]
 description = "Must support."
@@ -12,4 +12,4 @@ languages = ["Must"]
 
 [grammars.must]
 repository = "https://github.com/must-sh/tree-sitter-must"
-rev = "8f4c7934685291ed58f97c20c1152dc0fcb43274"
+rev = "96cc95f59013b2ffdcfba4bde5275339d05096fa"
